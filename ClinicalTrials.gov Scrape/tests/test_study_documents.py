@@ -109,12 +109,33 @@ class StudyDocumentTests(unittest.TestCase):
             path.write_text(json.dumps([study]), encoding="utf-8")
             with patch("scripts.download_study_pdfs.create_session") as create, patch("builtins.print"):
                 create.return_value.__enter__.return_value = session
-                self.assertEqual(download_main(["--input", str(path), "--output-dir", directory, "--delay", "0"]), 0)
-                self.assertEqual(download_main(["--input", str(path), "--output-dir", directory, "--delay", "0"]), 0)
+                self.assertEqual(download_main(["--input", str(path), "--output-dir", directory, "--delay", "0", "--all"]), 0)
+                self.assertEqual(download_main(["--input", str(path), "--output-dir", directory, "--delay", "0", "--all"]), 0)
             self.assertEqual((Path(directory) / "files/NCT12345607/Prot_SAP_000.pdf").read_bytes(), b"%PDF-test")
             self.assertEqual((Path(directory) / "files/NCT12345607/ICF_001.pdf").read_bytes(), b"%PDF-test")
             self.assertEqual(session.get.call_count, 2)
             self.assertEqual(json.loads(path.read_text(encoding="utf-8")), [study])
+
+    def test_pdf_downloader_selects_ids_from_file_and_command_line(self):
+        first, second = self.study(), self.study()
+        first["protocolSection"] = {"identificationModule": {"nctId": "NCT12345607"}}
+        second["protocolSection"] = {"identificationModule": {"nctId": "NCT12345608"}}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "studies.json"
+            path.write_text(json.dumps([first, second]), encoding="utf-8")
+            ids = Path(directory) / "ids.txt"
+            ids.write_text("NCT12345608\n\nNCT12345608\n", encoding="utf-8")
+            with patch("scripts.download_study_pdfs.create_session"), patch("scripts.download_study_pdfs.download_study_pdfs") as download:
+                download.return_value = 0
+                with patch("scripts.download_study_pdfs.DEFAULT_NCT_IDS_FILE", ids):
+                    self.assertEqual(download_main(["--input", str(path)]), 0)
+                    self.assertEqual(list(download.call_args.args[0]), ["NCT12345608"])
+                self.assertEqual(download_main(["--input", str(path), "--nct-ids-file", str(ids)]), 0)
+                self.assertEqual(list(download.call_args.args[0]), ["NCT12345608"])
+                self.assertEqual(download_main(["--input", str(path), "--nct-id", "NCT12345607"]), 0)
+                self.assertEqual(list(download.call_args.args[0]), ["NCT12345607"])
+                self.assertEqual(download_main(["--input", str(path), "--all"]), 0)
+                self.assertEqual(list(download.call_args.args[0]), ["NCT12345607", "NCT12345608"])
 
     def test_pdf_downloader_dry_run_and_continues_after_failure(self):
         session = Mock()
@@ -130,6 +151,20 @@ class StudyDocumentTests(unittest.TestCase):
             self.assertEqual(download_study_pdfs(studies, directory, session, delay=0), 1)
             self.assertEqual(session.get.call_count, 2)
             self.assertTrue((Path(directory) / "files/NCT12345607/ICF_001.pdf").exists())
+
+    def test_pdf_downloader_fetches_missing_selected_study_metadata(self):
+        session = Mock()
+        session.get.return_value.json.return_value = self.study()
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "studies.json"
+            path.write_text("[]", encoding="utf-8")
+            with patch("scripts.download_study_pdfs.create_session") as create, patch("scripts.download_study_pdfs.download_study_pdfs", return_value=0) as download:
+                create.return_value.__enter__.return_value = session
+                self.assertEqual(download_main(["--input", str(path), "--nct-id", "NCT12345607", "--dry-run"]), 0)
+            self.assertEqual(list(download.call_args.args[0]), ["NCT12345607"])
+            session.get.assert_called_once_with(
+                "https://clinicaltrials.gov/api/v2/studies/NCT12345607",
+                params={"format": "json", "fields": "DocumentSection"}, timeout=30)
 
 
 if __name__ == "__main__":
