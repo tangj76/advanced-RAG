@@ -147,13 +147,20 @@ python -m scripts.download_study_pdfs
 ```
 
 It reads `outputs/scrape/roche_studies.json` without changing it and downloads
-all posted PDF types to `outputs/documents/files/<NCT_ID>/<filename>`. It derives
+all posted PDF types for the IDs in `selected_nct_ids.txt` to
+`outputs/documents/files/<NCT_ID>/<filename>`. Edit that file to change the default
+selection, with one NCT ID per line. It derives
 CDN URLs even from older saved records that do not contain a `url` field. Existing
 files are skipped, failed downloads are reported, and the command exits nonzero
 if any downloads or document records fail. Retry the command to resume.
 
 Use `--dry-run` to list files without downloading, `--nct-id NCT04236141` to
-limit the run to a study (repeat the option for more), `--input` to choose a
+select a study (repeat the option for more), `--nct-ids-file path/to/ids.txt`
+to use another list, or `--all` to select every saved study. Selection options
+are mutually exclusive. For selected IDs absent from the saved export, the
+downloader fetches document metadata from the ClinicalTrials.gov API, including
+in dry runs; it does not modify the saved export.
+Use `--input` to choose a
 saved JSON array, `--output-dir` to change the destination, and `--delay` to
 change the default 0.5-second interval between download requests.
 
