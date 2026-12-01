@@ -191,8 +191,6 @@ ignore = [
 "tests/**" = ["D101", "D102", "D103", "D104", "D105", "PLC0415"]
 # The publishing scripts' tests, named as sentences like the ones above.
 "scripts/tests/**" = ["D101", "D102", "D103", "D104", "D105"]
-# The Roche ClinicalTrials.gov corpus build tests, named as sentences.
-"roche_ctgov/tests/**" = ["D101", "D102", "D103", "D104", "D105"]
 
 [tool.ruff.lint.pep8-naming]
 ignore-names = ["X*", "setUp"]
