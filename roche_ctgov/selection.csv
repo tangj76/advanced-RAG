@@ -1,0 +1,326 @@
+nct_id,role,selected_by,acronym,status,matched_core_study,overlap_terms
+NCT03424005,core,nct_column,Morpheus-panBC,RECRUITING,,
+NCT04108156,core,study_id:GR40550,Pagoda,ACTIVE_NOT_RECRUITING,,
+NCT04552899,core,study_id:WA42293,STARSCAPE,TERMINATED,,
+NCT04853251,core,nct_column,Belvedere,ACTIVE_NOT_RECRUITING,,
+NCT04929223,core,nct_column,,RECRUITING,,
+NCT04961996,core,nct_column,,ACTIVE_NOT_RECRUITING,,
+NCT05169515,core,nct_column,,ACTIVE_NOT_RECRUITING,,
+NCT05626114,core,nct_column,,RECRUITING,,
+NCT05878769,core,nct_column,,ACTIVE_NOT_RECRUITING,,
+NCT05968326,core,nct_column,IMCODE003,ACTIVE_NOT_RECRUITING,,
+NCT06603246,core,nct_column,,TERMINATED,,
+NCT06619587,core,nct_column,,RECRUITING,,
+NCT07137598,core,nct_column,,RECRUITING,,
+NCT07169578,core,nct_column,TRONTIER 1,ACTIVE_NOT_RECRUITING,,
+NCT07170150,core,nct_column,TRONTIER 2,ACTIVE_NOT_RECRUITING,,
+NCT07174310,core,study_id:BN44715,PARAISO,RECRUITING,,
+NCT07177352,core,study_id:WP45722,TRAVELLER,RECRUITING,,
+NCT07351045,core,nct_column,Enith1,ACTIVE_NOT_RECRUITING,,
+NCT07413939,core,nct_column,BREnnA,RECRUITING,,
+NCT07541079,core,nct_column,,RECRUITING,,
+NCT07781657,core,nct_column,TARBELA-AD,RECRUITING,,
+NCT07783009,core,study_id:AL46650,,AVAILABLE,,
+NCT07827573,core,nct_column,kalitERA,RECRUITING,,
+NCT07843498,core,nct_column,ZUPREME-3,RECRUITING,,
+NCT07889648,core,study_id:WC45975,ENI-SPIRE-2,NOT_YET_RECRUITING,,
+NCT05238831,distractor,mesh_overlap,,WITHDRAWN,NCT03424005,130-nm albumin-bound paclitaxel; Bevacizumab; Breast Neoplasms; Capecitabine; Carboplatin; Fulvestrant; Letrozole; atezolizumab; eribulin; palbociclib
+NCT04503551,distractor,mesh_overlap,PAVILION,COMPLETED,NCT04108156,Injections; Ranibizumab
+NCT01254409,distractor,mesh_overlap,PRM151F-12GL,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis; PRM-151
+NCT00056823,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT04449874,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT04929223,Bevacizumab; Cetuximab; Colorectal Neoplasms; atezolizumab; inavolisib
+NCT03332797,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT04961996,Breast Neoplasms; Gonadotropin-Releasing Hormone; giredestrant
+NCT03075696,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT05169515,"Lymphoma, Non-Hodgkin; glofitamab; obinutuzumab; tocilizumab"
+NCT00973011,distractor,mesh_overlap,,COMPLETED,NCT05626114,Geographic Atrophy
+NCT03615040,distractor,mesh_overlap,COPD-ST2OP,COMPLETED,NCT05878769,"Pulmonary Disease, Chronic Obstructive; astegolimab"
+NCT04400474,distractor,mesh_overlap,CABATEN,COMPLETED,NCT05968326,Adenocarcinoma; atezolizumab
+NCT00384566,distractor,mesh_overlap,,WITHDRAWN,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT00467779,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00074438,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT05457998,distractor,mesh_overlap,,ENROLLING_BY_INVITATION,NCT07169578,Alzheimer Disease; Cognitive Dysfunction
+NCT06191952,distractor,mesh_overlap,,UNKNOWN,NCT07170150,Alzheimer Disease; Cognitive Dysfunction
+NCT00640952,distractor,mesh_overlap,,WITHDRAWN,NCT07174310,Parkinson Disease
+NCT00469664,distractor,mesh_overlap,Guanfacine,UNKNOWN,NCT07177352,Cognitive Dysfunction
+NCT02671292,distractor,mesh_overlap,POMC-A,UNKNOWN,NCT07351045,Obesity; Overweight
+NCT05062889,distractor,mesh_overlap,ERASE-CRC,SUSPENDED,NCT07413939,Capecitabine; Trastuzumab; tucatinib
+NCT03916744,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms; giredestrant
+NCT00531804,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00043823,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT04436744,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms; giredestrant
+NCT02679937,distractor,mesh_overlap,POMC-Fit4Duty,COMPLETED,NCT07843498,Obesity; Overweight
+NCT00001723,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT04931342,distractor,mesh_overlap,BOUQUET,ACTIVE_NOT_RECRUITING,NCT03424005,Bevacizumab; Letrozole; abemaciclib; atezolizumab; giredestrant; inavolisib; ipatasertib; palbociclib
+NCT00056836,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT02550873,distractor,mesh_overlap,,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis; PRM-151
+NCT00061594,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT07323576,distractor,mesh_overlap,INAVO-CRC,WITHDRAWN,NCT04929223,Bevacizumab; Colorectal Neoplasms; Folfox protocol; IFL protocol; inavolisib
+NCT04546009,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT04961996,Breast Neoplasms; Gonadotropin-Releasing Hormone; giredestrant
+NCT03467373,distractor,mesh_overlap,,COMPLETED,NCT05169515,"Lymphoma, Non-Hodgkin; glofitamab; obinutuzumab; tocilizumab"
+NCT01229215,distractor,mesh_overlap,,COMPLETED,NCT05626114,Geographic Atrophy
+NCT05037929,distractor,mesh_overlap,,COMPLETED,NCT05878769,"Pulmonary Disease, Chronic Obstructive; astegolimab"
+NCT00127036,distractor,mesh_overlap,,TERMINATED,NCT05968326,Adenocarcinoma
+NCT00457301,distractor,mesh_overlap,,COMPLETED,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT00888108,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00077870,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT00736775,distractor,mesh_overlap,,COMPLETED,NCT07169578,Alzheimer Disease
+NCT00884507,distractor,mesh_overlap,,COMPLETED,NCT07170150,Alzheimer Disease
+NCT01388556,distractor,mesh_overlap,PD4PD,COMPLETED,NCT07174310,Parkinson Disease
+NCT01224106,distractor,mesh_overlap,Scarlet Road,COMPLETED,NCT07177352,Alzheimer Disease
+NCT03249324,distractor,mesh_overlap,,UNKNOWN,NCT07351045,Obesity; Overweight
+NCT00127933,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT04576455,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07541079,Breast Neoplasms; giredestrant
+NCT01343966,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00047736,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT05296798,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07827573,Breast Neoplasms; giredestrant
+NCT05110846,distractor,mesh_overlap,,COMPLETED,NCT07843498,Obesity; Overweight
+NCT00111631,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT02344472,distractor,mesh_overlap,,UNKNOWN,NCT03424005,130-nm albumin-bound paclitaxel; Breast Neoplasms; Capecitabine; Fulvestrant; Letrozole; eribulin; ribociclib
+NCT00079742,distractor,mesh_overlap,,COMPLETED,NCT04108156,Injections
+NCT04594707,distractor,mesh_overlap,STARSCAPE-OLE,TERMINATED,NCT04552899,Idiopathic Pulmonary Fibrosis; PRM-151
+NCT00090623,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT00959647,distractor,mesh_overlap,,COMPLETED,NCT04929223,Bevacizumab; Colorectal Neoplasms; Folfox protocol; IFL protocol
+NCT05306340,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT04961996,Breast Neoplasms; Gonadotropin-Releasing Hormone; giredestrant
+NCT03533283,distractor,mesh_overlap,,COMPLETED,NCT05169515,"Lymphoma, Non-Hodgkin; glofitamab; obinutuzumab; tocilizumab"
+NCT01256827,distractor,mesh_overlap,SEVEN UP,COMPLETED,NCT05626114,Geographic Atrophy
+NCT05595642,distractor,mesh_overlap,ARNASA,TERMINATED,NCT05878769,"Pulmonary Disease, Chronic Obstructive; astegolimab"
+NCT00137839,distractor,mesh_overlap,,COMPLETED,NCT05968326,Adenocarcinoma
+NCT01009424,distractor,mesh_overlap,,WITHDRAWN,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT01359696,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00106522,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT01397578,distractor,mesh_overlap,,COMPLETED,NCT07169578,Alzheimer Disease
+NCT01656525,distractor,mesh_overlap,,COMPLETED,NCT07170150,Alzheimer Disease
+NCT01856244,distractor,mesh_overlap,StaBLE,COMPLETED,NCT07174310,Parkinson Disease
+NCT01677754,distractor,mesh_overlap,MAyflOwer RoAD,COMPLETED,NCT07177352,Alzheimer Disease
+NCT05475054,distractor,mesh_overlap,MILSOBES,COMPLETED,NCT07351045,Obesity; Overweight
+NCT00130507,distractor,mesh_overlap,,TERMINATED,NCT07413939,Capecitabine; Trastuzumab
+NCT05896566,distractor,mesh_overlap,PREcoopERA,COMPLETED,NCT07541079,Breast Neoplasms; giredestrant
+NCT01701089,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00063154,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT07054190,distractor,mesh_overlap,,RECRUITING,NCT07827573,Breast Neoplasms; giredestrant
+NCT05648383,distractor,mesh_overlap,DigiCare4You,COMPLETED,NCT07843498,Obesity; Overweight
+NCT00111670,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT03337698,distractor,mesh_overlap,Morpheus Lung,TERMINATED,NCT03424005,Bevacizumab; Carboplatin; Gemcitabine; atezolizumab; ipatasertib; sacituzumab govitecan; tocilizumab
+NCT00095433,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT00080223,distractor,mesh_overlap,,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00251459,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT02291289,distractor,mesh_overlap,MODUL,COMPLETED,NCT04929223,Bevacizumab; Cetuximab; Colorectal Neoplasms; atezolizumab
+NCT01823835,distractor,mesh_overlap,,TERMINATED,NCT04961996,Breast Neoplasms; Gonadotropin-Releasing Hormone
+NCT04077723,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT05169515,"Lymphoma, Non-Hodgkin; glofitamab; obinutuzumab; tocilizumab"
+NCT01602120,distractor,mesh_overlap,,TERMINATED,NCT05626114,Geographic Atrophy
+NCT01741480,distractor,mesh_overlap,,COMPLETED,NCT05878769,"Pulmonary Disease, Chronic Obstructive"
+NCT00201734,distractor,mesh_overlap,,TERMINATED,NCT05968326,Adenocarcinoma
+NCT02114515,distractor,mesh_overlap,PArTNER,COMPLETED,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT01363024,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00106535,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT01723826,distractor,mesh_overlap,,COMPLETED,NCT07169578,Alzheimer Disease
+NCT01760005,distractor,mesh_overlap,DIAN-TU,ACTIVE_NOT_RECRUITING,NCT07170150,Alzheimer Disease
+NCT02095171,distractor,mesh_overlap,,COMPLETED,NCT07174310,Parkinson Disease
+NCT01998841,distractor,mesh_overlap,,COMPLETED,NCT07177352,Alzheimer Disease
+NCT05794581,distractor,mesh_overlap,,COMPLETED,NCT07351045,Obesity; Overweight
+NCT00148876,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT07100106,distractor,mesh_overlap,MoonROSE,RECRUITING,NCT07541079,Breast Neoplasms; giredestrant
+NCT02051608,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00091663,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT07214662,distractor,mesh_overlap,,TERMINATED,NCT07827573,Breast Neoplasms; giredestrant
+NCT05814107,distractor,mesh_overlap,,COMPLETED,NCT07843498,Obesity; Overweight
+NCT00147836,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT04486352,distractor,mesh_overlap,EndoMAP,RECRUITING,NCT03424005,Bevacizumab; Letrozole; abemaciclib; atezolizumab; giredestrant; inavolisib; ipatasertib
+NCT00344227,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT00287716,distractor,mesh_overlap,,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00363168,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT05862285,distractor,mesh_overlap,UmbrellaMAX,RECRUITING,NCT04929223,Bevacizumab; Tiragolumab; atezolizumab; inavolisib
+NCT06065748,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT04961996,Gonadotropin-Releasing Hormone; giredestrant
+NCT05219513,distractor,mesh_overlap,,TERMINATED,NCT05169515,"Lymphoma, Non-Hodgkin; glofitamab; obinutuzumab; tocilizumab"
+NCT02247479,distractor,mesh_overlap,CHROMA,TERMINATED,NCT05626114,Geographic Atrophy
+NCT02546700,distractor,mesh_overlap,,COMPLETED,NCT05878769,"Pulmonary Disease, Chronic Obstructive"
+NCT00447330,distractor,mesh_overlap,XAGastric,COMPLETED,NCT05968326,Adenocarcinoma
+NCT04353661,distractor,mesh_overlap,,TERMINATED,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT01875705,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00106548,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT02187627,distractor,mesh_overlap,,COMPLETED,NCT07169578,Alzheimer Disease
+NCT02353598,distractor,mesh_overlap,,COMPLETED,NCT07170150,Alzheimer Disease
+NCT02157714,distractor,mesh_overlap,,COMPLETED,NCT07174310,Parkinson Disease
+NCT02370524,distractor,mesh_overlap,,COMPLETED,NCT07177352,Alzheimer Disease
+NCT06062069,distractor,mesh_overlap,,COMPLETED,NCT07351045,Obesity; Overweight
+NCT00216073,distractor,mesh_overlap,,TERMINATED,NCT07413939,Capecitabine; Trastuzumab
+NCT07643831,distractor,mesh_overlap,,AVAILABLE,NCT07541079,Breast Neoplasms; giredestrant
+NCT02626377,distractor,mesh_overlap,ICE,TERMINATED,NCT07781657,Alzheimer Disease
+NCT00095225,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT07867262,distractor,mesh_overlap,FrontROSE,NOT_YET_RECRUITING,NCT07827573,Breast Neoplasms; giredestrant
+NCT06341179,distractor,mesh_overlap,More2Sleep,RECRUITING,NCT07843498,Obesity; Overweight
+NCT00168519,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT04802759,distractor,mesh_overlap,,RECRUITING,NCT03424005,abemaciclib; atezolizumab; giredestrant; inavolisib; ipatasertib; palbociclib; ribociclib
+NCT00378196,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT00287729,distractor,mesh_overlap,,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00379795,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT06784947,distractor,mesh_overlap,,TERMINATED,NCT04929223,Bevacizumab; Colorectal Neoplasms; Tiragolumab; atezolizumab
+NCT00005635,distractor,mesh_overlap,,COMPLETED,NCT04961996,Breast Neoplasms
+NCT04313608,distractor,mesh_overlap,,COMPLETED,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT02247531,distractor,mesh_overlap,SPECTRI,TERMINATED,NCT05626114,Geographic Atrophy
+NCT02918019,distractor,mesh_overlap,,COMPLETED,NCT05878769,astegolimab
+NCT00515411,distractor,mesh_overlap,,COMPLETED,NCT05968326,Adenocarcinoma
+NCT05008081,distractor,mesh_overlap,,RECRUITING,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT02048709,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00106574,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT02524899,distractor,mesh_overlap,,COMPLETED,NCT07169578,Cognitive Dysfunction
+NCT02640092,distractor,mesh_overlap,,COMPLETED,NCT07170150,Alzheimer Disease
+NCT03100149,distractor,mesh_overlap,PASADENA,ACTIVE_NOT_RECRUITING,NCT07174310,Parkinson Disease
+NCT02670083,distractor,mesh_overlap,CREAD,TERMINATED,NCT07177352,Alzheimer Disease
+NCT06525935,distractor,mesh_overlap,,COMPLETED,NCT07351045,Obesity; Overweight
+NCT00309556,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT00005649,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT02792179,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00125359,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00022672,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms
+NCT06628362,distractor,mesh_overlap,,COMPLETED,NCT07843498,Obesity; Overweight
+NCT00243984,distractor,mesh_overlap,,SUSPENDED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT03006172,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT03424005,Breast Neoplasms; Fulvestrant; Letrozole; Metformin; inavolisib; palbociclib
+NCT00384449,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT00662038,distractor,mesh_overlap,PIPF-012,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00387582,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT00116506,distractor,mesh_overlap,,COMPLETED,NCT04929223,Bevacizumab; Colorectal Neoplasms; Folfox protocol
+NCT00033514,distractor,mesh_overlap,,COMPLETED,NCT04961996,Breast Neoplasms
+NCT04408638,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT02288559,distractor,mesh_overlap,,COMPLETED,NCT05626114,Geographic Atrophy
+NCT03747575,distractor,mesh_overlap,,COMPLETED,NCT05878769,astegolimab
+NCT00548548,distractor,mesh_overlap,AVAGAST,COMPLETED,NCT05968326,Adenocarcinoma
+NCT05147688,distractor,mesh_overlap,,RECRUITING,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT02471846,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00109408,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT02761330,distractor,mesh_overlap,RCC2,COMPLETED,NCT07169578,Cognitive Dysfunction
+NCT02820896,distractor,mesh_overlap,,COMPLETED,NCT07170150,Alzheimer Disease
+NCT03205956,distractor,mesh_overlap,MPDP,COMPLETED,NCT07174310,Parkinson Disease
+NCT03114657,distractor,mesh_overlap,CREAD 2,TERMINATED,NCT07177352,Alzheimer Disease
+NCT06965413,distractor,mesh_overlap,GYMINDA,ACTIVE_NOT_RECRUITING,NCT07351045,Obesity; Overweight
+NCT00811135,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT00038402,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT03289143,distractor,mesh_overlap,,TERMINATED,NCT07781657,Alzheimer Disease
+NCT00125372,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00045032,distractor,mesh_overlap,HERA,COMPLETED,NCT07827573,Breast Neoplasms
+NCT06982131,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07843498,Obesity; Overweight
+NCT00266240,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT03193190,distractor,mesh_overlap,,COMPLETED,NCT03424005,130-nm albumin-bound paclitaxel; Bevacizumab; Gemcitabine; atezolizumab; selicrelumab; tocilizumab
+NCT00395551,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT01064817,distractor,mesh_overlap,,COMPLETED,NCT04552899,PRM-151
+NCT00395707,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT00208260,distractor,mesh_overlap,,COMPLETED,NCT04929223,Colorectal Neoplasms; Folfox protocol; IFL protocol
+NCT00050167,distractor,mesh_overlap,,COMPLETED,NCT04961996,Breast Neoplasms
+NCT04657302,distractor,mesh_overlap,,COMPLETED,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT02332343,distractor,mesh_overlap,SIGHT,COMPLETED,NCT05626114,Geographic Atrophy
+NCT04386616,distractor,mesh_overlap,COVASTIL,COMPLETED,NCT05878769,astegolimab
+NCT00563784,distractor,mesh_overlap,,COMPLETED,NCT05968326,Adenocarcinoma
+NCT05568043,distractor,mesh_overlap,REVISITS,COMPLETED,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT02488330,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00144508,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT03443973,distractor,mesh_overlap,,TERMINATED,NCT07169578,Alzheimer Disease
+NCT03444870,distractor,mesh_overlap,,TERMINATED,NCT07170150,Alzheimer Disease
+NCT03245216,distractor,mesh_overlap,FAST-PD,COMPLETED,NCT07174310,Parkinson Disease
+NCT03455582,distractor,mesh_overlap,PRO-COG,COMPLETED,NCT07177352,Cognitive Dysfunction
+NCT07081958,distractor,mesh_overlap,,COMPLETED,NCT07351045,Obesity; Overweight
+NCT00811993,distractor,mesh_overlap,,TERMINATED,NCT07413939,Capecitabine; Trastuzumab
+NCT00051779,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT03491150,distractor,mesh_overlap,CREAD OLE,TERMINATED,NCT07781657,Alzheimer Disease
+NCT00130728,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00060138,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms
+NCT07137585,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07843498,Obesity; Overweight
+NCT00266253,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT03280563,distractor,mesh_overlap,MORPHEUS HR+BC,COMPLETED,NCT03424005,Bevacizumab; Breast Neoplasms; Fulvestrant; abemaciclib; atezolizumab; ipatasertib
+NCT00403039,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT01366209,distractor,mesh_overlap,ASCEND,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00403156,distractor,mesh_overlap,,WITHDRAWN,NCT04853251,Ranibizumab
+NCT00208546,distractor,mesh_overlap,,COMPLETED,NCT04929223,Bevacizumab; Cetuximab; Colorectal Neoplasms
+NCT00068341,distractor,mesh_overlap,,COMPLETED,NCT04961996,Breast Neoplasms
+NCT05364424,distractor,mesh_overlap,,COMPLETED,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT02399072,distractor,mesh_overlap,,TERMINATED,NCT05626114,Geographic Atrophy
+NCT05772013,distractor,mesh_overlap,OPACE,RECRUITING,NCT05878769,"Pulmonary Disease, Chronic Obstructive"
+NCT00597506,distractor,mesh_overlap,BEV/EV,COMPLETED,NCT05968326,Adenocarcinoma
+NCT05825261,distractor,mesh_overlap,ENBED,RECRUITING,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT02490475,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00144521,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT03828747,distractor,mesh_overlap,,COMPLETED,NCT07169578,Alzheimer Disease
+NCT03938870,distractor,mesh_overlap,,COMPLETED,NCT07170150,Alzheimer Disease
+NCT03886090,distractor,mesh_overlap,FaST-PD II,COMPLETED,NCT07174310,Parkinson Disease
+NCT03977584,distractor,mesh_overlap,,COMPLETED,NCT07177352,Alzheimer Disease
+NCT07207148,distractor,mesh_overlap,,RECRUITING,NCT07351045,Obesity; Overweight
+NCT00885755,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT00077857,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT04023994,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00137800,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00083031,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms
+NCT07351058,distractor,mesh_overlap,Enith2,RECRUITING,NCT07843498,Obesity; Overweight
+NCT00276939,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT04920708,distractor,mesh_overlap,FAIM,ACTIVE_NOT_RECRUITING,NCT03424005,Breast Neoplasms; Fulvestrant; abemaciclib; ipatasertib; palbociclib; ribociclib
+NCT00403325,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT01872689,distractor,mesh_overlap,,COMPLETED,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00406796,distractor,mesh_overlap,,COMPLETED,NCT04853251,Ranibizumab
+NCT00349336,distractor,mesh_overlap,,COMPLETED,NCT04929223,Bevacizumab; Colorectal Neoplasms; Folfox protocol
+NCT00087620,distractor,mesh_overlap,,TERMINATED,NCT04961996,Breast Neoplasms
+NCT05533775,distractor,mesh_overlap,iMATRIX GLO,RECRUITING,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT02479386,distractor,mesh_overlap,Proxima A,TERMINATED,NCT05626114,Geographic Atrophy
+NCT06462118,distractor,mesh_overlap,,COMPLETED,NCT05878769,astegolimab
+NCT00719264,distractor,mesh_overlap,,COMPLETED,NCT05968326,Adenocarcinoma
+NCT06775028,distractor,mesh_overlap,AFFIRMO,RECRUITING,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT02494596,distractor,condition_text_overlap,,COMPLETED,NCT06619587,solid tumor
+NCT00144534,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT04339413,distractor,mesh_overlap,,TERMINATED,NCT07169578,Alzheimer Disease
+NCT04374253,distractor,mesh_overlap,,TERMINATED,NCT07170150,Alzheimer Disease
+NCT04777331,distractor,mesh_overlap,PADOVA,ACTIVE_NOT_RECRUITING,NCT07174310,Parkinson Disease
+NCT04394845,distractor,mesh_overlap,,COMPLETED,NCT07177352,Alzheimer Disease
+NCT07499050,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07351045,Obesity; Overweight
+NCT00964704,distractor,mesh_overlap,,WITHDRAWN,NCT07413939,Capecitabine; Trastuzumab
+NCT00089479,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT04566003,distractor,mesh_overlap,,COMPLETED,NCT07781657,Alzheimer Disease
+NCT00150657,distractor,mesh_overlap,,UNKNOWN,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00095706,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms
+NCT07589686,distractor,mesh_overlap,ZYNERGY,NOT_YET_RECRUITING,NCT07843498,Obesity; Overweight
+NCT00316758,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT02514681,distractor,mesh_overlap,PRECIOUS,COMPLETED,NCT03424005,130-nm albumin-bound paclitaxel; Breast Neoplasms; Capecitabine; Gemcitabine; eribulin
+NCT00407381,distractor,mesh_overlap,,COMPLETED,NCT04108156,Ranibizumab
+NCT02141087,distractor,mesh_overlap,,APPROVED_FOR_MARKETING,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00424710,distractor,mesh_overlap,PEARL,COMPLETED,NCT04853251,Ranibizumab
+NCT00497497,distractor,mesh_overlap,,COMPLETED,NCT04929223,Bevacizumab; Cetuximab; Colorectal Neoplasms
+NCT00096967,distractor,mesh_overlap,,COMPLETED,NCT04961996,Breast Neoplasms
+NCT06043674,distractor,mesh_overlap,,RECRUITING,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT02745119,distractor,mesh_overlap,,TERMINATED,NCT05626114,Geographic Atrophy
+NCT07059091,distractor,mesh_overlap,COPD-OMA,RECRUITING,NCT05878769,"Pulmonary Disease, Chronic Obstructive"
+NCT00781612,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT05968326,atezolizumab
+NCT07059273,distractor,mesh_overlap,AIREIC,WITHDRAWN,NCT06603246,"Pulmonary Disease, Chronic Obstructive"
+NCT02541604,distractor,condition_text_overlap,,TERMINATED,NCT06619587,solid tumor
+NCT00144547,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT04482660,distractor,mesh_overlap,,ENROLLING_BY_INVITATION,NCT07169578,Cognitive Dysfunction
+NCT04592341,distractor,mesh_overlap,,TERMINATED,NCT07170150,Alzheimer Disease
+NCT05152394,distractor,mesh_overlap,,RECRUITING,NCT07174310,Parkinson Disease
+NCT04623242,distractor,mesh_overlap,DIAN-TU,COMPLETED,NCT07177352,Alzheimer Disease
+NCT07670416,distractor,mesh_overlap,,RECRUITING,NCT07351045,Obesity; Overweight
+NCT01026142,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT00097487,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT04639050,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07781657,Alzheimer Disease
+NCT00153803,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00105456,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms
+NCT07691736,distractor,mesh_overlap,CoFFIe,RECRUITING,NCT07843498,Obesity; Overweight
+NCT00366379,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT02715531,distractor,mesh_overlap,,COMPLETED,NCT03424005,130-nm albumin-bound paclitaxel; Bevacizumab; Capecitabine; Gemcitabine; atezolizumab
+NCT00444600,distractor,mesh_overlap,LRT for DME,COMPLETED,NCT04108156,Ranibizumab
+NCT02168530,distractor,mesh_overlap,,WITHDRAWN,NCT04552899,Idiopathic Pulmonary Fibrosis
+NCT00445003,distractor,mesh_overlap,LRTforDME+PRP,COMPLETED,NCT04853251,Ranibizumab
+NCT00577109,distractor,mesh_overlap,,WITHDRAWN,NCT04929223,Bevacizumab; Cetuximab; Colorectal Neoplasms
+NCT00109239,distractor,mesh_overlap,,COMPLETED,NCT04961996,Breast Neoplasms
+NCT06084936,distractor,mesh_overlap,GLOBRYTE,RECRUITING,NCT05169515,glofitamab; obinutuzumab; tocilizumab
+NCT03295877,distractor,mesh_overlap,,COMPLETED,NCT05626114,Geographic Atrophy
+NCT07822334,distractor,mesh_overlap,,RECRUITING,NCT05878769,"Pulmonary Disease, Chronic Obstructive"
+NCT00847119,distractor,mesh_overlap,xeberecto,COMPLETED,NCT05968326,Adenocarcinoma
+NCT02548390,distractor,condition_text_overlap,,TERMINATED,NCT06619587,solid tumor
+NCT00144560,distractor,mesh_overlap,,COMPLETED,NCT07137598,"Arthritis, Rheumatoid"
+NCT05256134,distractor,mesh_overlap,SKYLINE,TERMINATED,NCT07169578,Alzheimer Disease
+NCT05260151,distractor,mesh_overlap,,UNKNOWN,NCT07170150,Alzheimer Disease
+NCT05538455,distractor,mesh_overlap,,COMPLETED,NCT07174310,Parkinson Disease
+NCT05326009,distractor,mesh_overlap,HTH,UNKNOWN,NCT07177352,Alzheimer Disease
+NCT07843472,distractor,mesh_overlap,ZUPREME-5,RECRUITING,NCT07351045,Obesity; Overweight
+NCT01041404,distractor,mesh_overlap,,COMPLETED,NCT07413939,Capecitabine; Trastuzumab
+NCT00109265,distractor,mesh_overlap,,COMPLETED,NCT07541079,Breast Neoplasms
+NCT05464368,distractor,mesh_overlap,,ACTIVE_NOT_RECRUITING,NCT07781657,Alzheimer Disease
+NCT00200395,distractor,mesh_overlap,,COMPLETED,NCT07783009,"Carcinoma, Non-Small-Cell Lung"
+NCT00114816,distractor,mesh_overlap,,COMPLETED,NCT07827573,Breast Neoplasms
+NCT07843485,distractor,mesh_overlap,ZUPREME-4,RECRUITING,NCT07843498,Obesity; Overweight
+NCT00368368,distractor,mesh_overlap,,COMPLETED,NCT07889648,"Diabetes Mellitus, Type 2"
+NCT02925234,distractor,mesh_overlap,DRUP,RECRUITING,NCT03424005,Bevacizumab; abemaciclib; atezolizumab; palbociclib; ribociclib

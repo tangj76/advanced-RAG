@@ -1,0 +1,635 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT09990001",
+      "orgStudyIdInfo": {
+        "id": "ZZ12345"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2026-555-11",
+          "type": "CTIS"
+        }
+      ],
+      "organization": {
+        "fullName": "Hoffmann-La Roche",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of Testumab in Early Example Disease",
+      "officialTitle": "A Phase III, Randomized Study of Testumab Versus Placebo",
+      "acronym": "TESTER 1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-03-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Hoffmann-La Roche",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Example Collaborator Inc",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This study evaluates testumab | placebo in early example disease.\n\nSecond paragraph of the summary.",
+      "detailedDescription": "Participants receive testumab every 4 weeks."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Early Example Disease"
+      ],
+      "keywords": [
+        "testumab",
+        "amyloid"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 800,
+        "type": "ESTIMATED"
+      },
+      "futureField": "a value from a field added to the API later"
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Testumab",
+          "type": "EXPERIMENTAL",
+          "description": "Testumab 1.8 mg/kg IV\nevery 4 weeks | for 72 weeks",
+          "interventionNames": [
+            "Drug: Testumab"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Testumab",
+          "description": "IV infusion",
+          "armGroupLabels": [
+            "Testumab"
+          ],
+          "otherNames": [
+            "RO9999999",
+            "Testara"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in CDR-SB",
+          "description": "Clinical Dementia Rating",
+          "timeFrame": "Baseline to Week 72"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Amyloid PET centiloid change",
+          "timeFrame": "Week 72"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Aged 50 to 85 years\n* MMSE score >= 22\n\nExclusion Criteria:\n\n* More than 4 microhemorrhages on MRI",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "50 Years",
+      "maximumAge": "85 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Reference Study ID Number: ZZ12345",
+          "role": "CONTACT",
+          "phone": "888-662-6728",
+          "email": "global-roche-genentech-trials@gene.com"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Clinical Trials",
+          "affiliation": "Hoffmann-La Roche",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Example Neurology Center",
+          "status": "RECRUITING",
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33176",
+          "country": "United States",
+          "contacts": [
+            {
+              "name": "Site Coordinator",
+              "role": "CONTACT",
+              "email": "site@example.org",
+              "phone": "305-555-0100"
+            }
+          ],
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "facility": "Clinique Exemple",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74846,
+            "lon": 4.84671
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Trial website",
+          "url": "https://example.org/tester1"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Qualified researchers may request access."
+    },
+    "futureModule": {
+      "futureKey": "an unknown module value",
+      "nested": {
+        "deep": 42
+      }
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "Recruited at 2 sites.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Testumab",
+          "description": "Testumab arm"
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "Placebo arm"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "401"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "399"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "350",
+                  "comment": "Week 72"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "362"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "51"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "37"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Testumab",
+          "description": "Testumab arm"
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "Placebo arm"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "401"
+            },
+            {
+              "groupId": "BG001",
+              "value": "399"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "71.3",
+                      "spread": "6.2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "70.9",
+                      "spread": "6.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "400"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "398"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "221"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "215"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "179"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "183"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change in CDR-SB",
+          "description": "Clinical Dementia Rating Sum of Boxes",
+          "populationDescription": "Modified intent-to-treat",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Week 72",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Testumab",
+              "description": "Testumab arm"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Placebo arm"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "380"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "385"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.21",
+                      "lowerLimit": "0.98",
+                      "upperLimit": "1.44"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.87",
+                      "lowerLimit": "1.65",
+                      "upperLimit": "2.09",
+                      "comment": "Imputed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0031",
+              "statisticalMethod": "MMRM",
+              "paramType": "Difference in LS means",
+              "paramValue": "-0.66",
+              "ciPctValue": "95",
+              "ciLowerLimit": "-1.09",
+              "ciUpperLimit": "-0.23"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Up to 76 weeks",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Testumab",
+          "description": "Testumab arm",
+          "seriousNumAffected": 31,
+          "seriousNumAtRisk": 401,
+          "otherNumAffected": 290,
+          "otherNumAtRisk": 401
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "Placebo arm",
+          "seriousNumAffected": 27,
+          "seriousNumAtRisk": 399,
+          "otherNumAffected": 251,
+          "otherNumAtRisk": 399
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "ARIA-E",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 27.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 6,
+              "numAffected": 5,
+              "numAtRisk": 401
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 399
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "notes": "Includes one fatal case",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 401
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 399
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 61,
+              "numAtRisk": 401
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 44,
+              "numAtRisk": 399
+            }
+          ]
+        },
+        {
+          "term": "Infusion related reaction",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 48,
+              "numAtRisk": 401
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 9,
+              "numAtRisk": 399
+            }
+          ]
+        },
+        {
+          "term": "Fall",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 22,
+              "numAtRisk": 401
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 25,
+              "numAtRisk": 399
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": true,
+        "restrictionType": "LTE60"
+      },
+      "pointOfContact": {
+        "title": "Medical Communications",
+        "organization": "Hoffmann-La Roche",
+        "phone": "800-821-8590",
+        "email": "genentech@druginfo.com"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-30"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000544",
+          "term": "Alzheimer Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003704",
+          "term": "Dementia"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

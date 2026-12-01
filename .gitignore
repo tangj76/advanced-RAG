@@ -53,3 +53,7 @@ planning-docs/
 /implementations/cross_document_synthesis/outputs/examples/decomposition/notebook_validation.json
 /implementations/cross_document_synthesis/outputs/validation/notebook_execution.json
 /implementations/cross_document_synthesis/outputs/validation/checkout_validation.json
+
+# Roche ClinicalTrials.gov Markdown corpus (roche_ctgov/): benchmark CSV stays local; build output is regenerated.
+/v2_TISL*.csv
+/roche_ctgov/markdown/
