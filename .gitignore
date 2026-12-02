@@ -56,4 +56,4 @@ planning-docs/
 
 # Roche ClinicalTrials.gov Markdown corpus (roche_ctgov/): benchmark CSV stays local; build output is regenerated.
 /v2_TISL*.csv
-/roche_ctgov/markdown/
+# /roche_ctgov/markdown/
