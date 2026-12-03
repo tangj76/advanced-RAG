@@ -70,7 +70,7 @@ METRICS = ("ndcg@10", "recall@3", "mrr")
 
 #: RI #1's recommended answering configuration: one retrieval, a model-free
 #: grade, at most one generation call, and the generator's own abstention.
-TOP_K = 10
+TOP_K = 25
 EVIDENCE_BUDGET = 8
 GENERATION_TOKENS = 512
 JUDGE_TOKENS = 400
@@ -249,6 +249,18 @@ def _retriever(name: str, documents: Sequence[Document]) -> Any:
     from aieng.advanced_rag.retrieval.sparse import BM25Retriever, HybridRetriever  # noqa: PLC0415
 
     chunks = chunks_for(documents, 1200, 200)
+    if name.endswith("-header"):
+        from aieng.advanced_rag.pipeline.hierarchical import detect_headings
+        from aieng.advanced_rag.retrieval.contextual import header_chunks
+
+        chunks = header_chunks(
+            chunks,
+            {d.doc_id: d.text for d in documents},
+            source_names={d.doc_id: d.doc_id for d in documents},
+            headings={d.doc_id: detect_headings(d.text, min_spacing=100) for d in documents},
+            head_chars=400,
+        )
+        name = name.removesuffix("-header")
     bm25 = BM25Retriever()
     bm25.index(chunks)
     if name == "bm25":
