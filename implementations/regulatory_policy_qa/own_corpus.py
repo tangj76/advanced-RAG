@@ -71,7 +71,7 @@ METRICS = ("ndcg@10", "recall@3", "mrr")
 #: RI #1's recommended answering configuration: one retrieval, a model-free
 #: grade, at most one generation call, and the generator's own abstention.
 TOP_K = 10
-EVIDENCE_BUDGET = 5
+EVIDENCE_BUDGET = 8
 GENERATION_TOKENS = 512
 JUDGE_TOKENS = 400
 
